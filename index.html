@@ -1,0 +1,596 @@
+<!doctype html>
+<html lang="id" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Abdul Chanan | Portfolio</title>
+
+    <!-- Import Font Poppins -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Script Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Konfigurasi Tema Terang (Clean & Modern Tech) -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              bgPrimary: "#ffffff" /* Putih murni */,
+              bgSecondary: "#f8fafc" /* Abu-abu sangat muda (Slate 50) */,
+              textDark: "#1e293b" /* Abu-abu gelap untuk judul (Slate 800) */,
+              textLight:
+                "#475569" /* Abu-abu sedang untuk paragraf (Slate 600) */,
+              accent: "#3b82f6" /* Biru cerah (Blue 500) */,
+              accentHover:
+                "#2563eb" /* Biru sedikit lebih gelap untuk efek hover */,
+            },
+            fontFamily: {
+              sans: ["Poppins", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="bg-bgPrimary text-textLight font-sans leading-relaxed">
+    <!-- NAVIGASI -->
+    <nav
+      class="fixed w-full top-0 z-50 bg-white/95 backdrop-blur-sm border-b border-gray-100 shadow-sm px-6 md:px-16 py-4 flex justify-between items-center"
+    >
+      <div class="text-2xl font-bold tracking-wider text-textDark">
+        Chanan<span class="text-accent">.</span>
+      </div>
+
+      <!-- Desktop Menu -->
+      <ul class="hidden md:flex gap-8 font-semibold text-textDark">
+        <li>
+          <a href="#beranda" class="hover:text-accent transition">Beranda</a>
+        </li>
+        <li>
+          <a href="#tentang" class="hover:text-accent transition">Tentang</a>
+        </li>
+        <li>
+          <a href="#keahlian" class="hover:text-accent transition">Keahlian</a>
+        </li>
+        <li>
+          <a href="#proyek" class="hover:text-accent transition">Proyek</a>
+        </li>
+        <li>
+          <a href="#pengalaman" class="hover:text-accent transition"
+            >Pengalaman</a
+          >
+        </li>
+        <li>
+          <a href="#kontak" class="hover:text-accent transition">Kontak</a>
+        </li>
+      </ul>
+
+      <!-- Mobile Burger Icon -->
+      <button
+        id="burger-btn"
+        class="md:hidden flex flex-col gap-1.5 focus:outline-none"
+      >
+        <span
+          class="w-6 h-0.5 bg-textDark transition-transform duration-300"
+        ></span>
+        <span
+          class="w-6 h-0.5 bg-textDark transition-opacity duration-300"
+        ></span>
+        <span
+          class="w-6 h-0.5 bg-textDark transition-transform duration-300"
+        ></span>
+      </button>
+    </nav>
+
+    <!-- Mobile Menu Dropdown -->
+    <div
+      id="mobile-menu"
+      class="fixed top-[68px] left-0 w-full bg-white border-b border-gray-100 transform -translate-y-full opacity-0 transition-all duration-300 z-40 md:hidden flex flex-col items-center py-6 gap-6 font-semibold shadow-xl pointer-events-none text-textDark"
+    >
+      <a href="#beranda" class="mobile-link hover:text-accent">Beranda</a>
+      <a href="#tentang" class="mobile-link hover:text-accent">Tentang</a>
+      <a href="#keahlian" class="mobile-link hover:text-accent">Keahlian</a>
+      <a href="#proyek" class="mobile-link hover:text-accent">Proyek</a>
+      <a href="#pengalaman" class="mobile-link hover:text-accent">Pengalaman</a>
+      <a href="#kontak" class="mobile-link hover:text-accent">Kontak</a>
+    </div>
+
+    <!-- BAGIAN BERANDA (Hero Section) -->
+    <section
+      id="beranda"
+      class="min-h-screen pt-20 px-6 md:px-16 flex flex-col-reverse md:flex-row items-center justify-center max-w-7xl mx-auto gap-12 bg-bgPrimary"
+    >
+      <div class="flex-1 text-center md:text-left">
+        <h1
+          class="text-4xl md:text-5xl lg:text-6xl font-bold mb-4 text-textDark"
+        >
+          Halo, Saya <br class="hidden md:block" />
+          <span class="text-accent">Abdul Chanan</span>
+        </h1>
+        <p class="text-lg mb-8 max-w-lg mx-auto md:mx-0 text-textLight">
+          Lulusan D3 Teknik Informatika | Pengembang Aplikasi & Editor Video
+          Edukasi.
+        </p>
+        <a
+          href="#kontak"
+          class="inline-block bg-accent text-white font-bold py-3 px-8 rounded-md hover:bg-accentHover transition transform hover:-translate-y-1 shadow-lg shadow-blue-500/30"
+          >Mari Berkolaborasi</a
+        >
+      </div>
+
+      <div class="flex-1 flex justify-center">
+        <!-- Ganti src di bawah dengan fotomu -->
+        <img
+          src="img/chanan.png"
+          alt="Foto Abdul Chanan"
+          class="w-64 h-64 md:w-80 md:h-80 object-cover rounded-full border-4 border-white shadow-[0_10px_40px_rgba(59,130,246,0.2)]"
+        />
+      </div>
+    </section>
+
+    <!-- BAGIAN TENTANG SAYA -->
+    <section
+      id="tentang"
+      class="py-24 px-6 md:px-16 bg-bgSecondary border-t border-gray-100"
+    >
+      <div class="max-w-4xl mx-auto text-center md:text-left">
+        <h2 class="text-3xl md:text-4xl font-bold text-accent mb-6">
+          Tentang Saya
+        </h2>
+        <p class="leading-loose text-lg text-textLight">
+          Saya adalah seorang profesional IT yang menggabungkan keahlian logika
+          pemrograman dengan kreativitas visual. Memiliki pengalaman yang kuat
+          dalam perancangan web dan aplikasi *mobile*, pemahaman infrastruktur
+          perangkat keras, serta rekam jejak selama 2 tahun sebagai penyunting
+          video menggunakan Adobe Premiere Pro. Saya terbiasa menyusun alur
+          kerja yang efisien dan memecahkan tantangan teknis secara pragmatis.
+        </p>
+      </div>
+    </section>
+
+    <!-- BAGIAN KEAHLIAN TEKNIS -->
+    <section
+      id="keahlian"
+      class="py-24 px-6 md:px-16 flex flex-col justify-center bg-bgPrimary"
+    >
+      <div class="max-w-6xl mx-auto w-full">
+        <h2 class="text-3xl md:text-4xl font-bold text-accent mb-4">
+          Keahlian & Spesialisasi
+        </h2>
+        <p class="mb-12 max-w-2xl text-textLight">
+          Kombinasi antara logika pemrograman, infrastruktur sistem, dan
+          kreativitas visual yang dibangun melalui pengalaman praktis.
+        </p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Card Web Dev -->
+          <div
+            class="bg-white p-6 rounded-lg border border-gray-100 border-b-4 hover:border-b-accent transition duration-300 transform hover:-translate-y-2 shadow-md hover:shadow-xl"
+          >
+            <h3 class="text-xl font-semibold mb-3 text-textDark">
+              Web Development
+            </h3>
+            <p class="text-sm leading-loose">
+              Pengembangan *backend* dan *frontend* menggunakan kerangka kerja
+              modern. <br />
+              <span class="text-accent font-medium mt-2 inline-block"
+                >Stack:</span
+              >
+              PHP, Laravel, CodeIgniter 3, JavaScript, Next.js.
+            </p>
+          </div>
+          <!-- Card Mobile Dev -->
+          <div
+            class="bg-white p-6 rounded-lg border border-gray-100 border-b-4 hover:border-b-accent transition duration-300 transform hover:-translate-y-2 shadow-md hover:shadow-xl"
+          >
+            <h3 class="text-xl font-semibold mb-3 text-textDark">
+              Mobile Development
+            </h3>
+            <p class="text-sm leading-loose">
+              Perancangan aplikasi Android dengan pendekatan UI deklaratif untuk
+              pengalaman pengguna yang mulus. <br />
+              <span class="text-accent font-medium mt-2 inline-block"
+                >Stack:</span
+              >
+              Android Studio, Jetpack Compose.
+            </p>
+          </div>
+          <!-- Card Multimedia -->
+          <div
+            class="bg-white p-6 rounded-lg border border-gray-100 border-b-4 hover:border-b-accent transition duration-300 transform hover:-translate-y-2 shadow-md hover:shadow-xl"
+          >
+            <h3 class="text-xl font-semibold mb-3 text-textDark">
+              Video Editing
+            </h3>
+            <p class="text-sm leading-loose">
+              2 tahun pengalaman mengedit video edukasi. Terbiasa dengan proses
+              penyuntingan manual untuk menjaga detail dan kualitas visual.
+              <br />
+              <span class="text-accent font-medium mt-2 inline-block"
+                >Tools:</span
+              >
+              Adobe Premiere Pro.
+            </p>
+          </div>
+          <!-- Card IT Support -->
+          <div
+            class="bg-white p-6 rounded-lg border border-gray-100 border-b-4 hover:border-b-accent transition duration-300 transform hover:-translate-y-2 shadow-md hover:shadow-xl"
+          >
+            <h3 class="text-xl font-semibold mb-3 text-textDark">IT Support</h3>
+            <p class="text-sm leading-loose">
+              Pemeliharaan infrastruktur harian dan penyelesaian masalah
+              perangkat keras operasional. <br />
+              <span class="text-accent font-medium mt-2 inline-block"
+                >Skills:</span
+              >
+              Hardware Troubleshooting, Konfigurasi BIOS, Jaringan Dasar.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAGIAN ETALASE PROYEK -->
+    <section
+      id="proyek"
+      class="py-24 px-6 md:px-16 flex flex-col justify-center bg-bgSecondary border-t border-gray-100"
+    >
+      <div class="max-w-6xl mx-auto w-full">
+        <h2 class="text-3xl md:text-4xl font-bold text-accent mb-12">
+          Etalase Proyek
+        </h2>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+          <!-- Proyek 1 -->
+          <div
+            class="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition duration-300 group flex flex-col border border-gray-100"
+          >
+            <div class="h-48 relative overflow-hidden">
+              <!-- Ganti 'nama-file-gambarmu.jpg' dengan lokasi gambar proyekmu -->
+              <img
+                src="img/proyek1.JPG"
+                alt="Sistem peminjaman ruang"
+                class="w-full h-full object-cover transition duration-300 group-hover:scale-110"
+              />
+
+              <!-- Efek overlay warna biru saat kursor diarahkan tetap dipertahankan -->
+              <div
+                class="absolute inset-0 bg-accent opacity-0 group-hover:opacity-10 transition duration-300"
+              ></div>
+            </div>
+            <div class="p-6 flex-1 flex flex-col">
+              <h3 class="text-xl font-bold mb-2 text-textDark">
+                Sistem Pemesanan Ruangan & Konsumsi
+              </h3>
+              <p class="text-sm mb-4 flex-1 text-textLight">
+                Aplikasi manajemen fasilitas internal yang dilengkapi dengan
+                alur pemesanan terstruktur serta penyesuaian format kalender
+                berbahasa Indonesia secara otomatis.
+              </p>
+              <div class="flex flex-wrap gap-2 mb-4">
+                <span
+                  class="bg-blue-50 px-3 py-1 text-xs rounded-full text-accent border border-blue-100 font-medium"
+                  >CodeIgniter 3</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Proyek 2 -->
+          <div
+            class="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition duration-300 group flex flex-col border border-gray-100"
+          >
+            <div class="h-48 relative overflow-hidden">
+              <!-- Ganti 'nama-file-gambarmu.jpg' dengan lokasi gambar proyekmu -->
+              <img
+                src="img/proyek2.jpg"
+                alt="Sistem motif Balai Batik"
+                class="w-full h-full object-cover transition duration-300 group-hover:scale-110"
+              />
+
+              <!-- Efek overlay warna biru saat kursor diarahkan tetap dipertahankan -->
+              <div
+                class="absolute inset-0 bg-accent opacity-0 group-hover:opacity-10 transition duration-300"
+              ></div>
+            </div>
+            <div class="p-6 flex-1 flex flex-col">
+              <h3 class="text-xl font-bold mb-2 text-textDark">
+                Aplikasi Mobile "Motif Batik"
+              </h3>
+              <p class="text-sm mb-4 flex-1 text-textLight">
+                Aplikasi Android yang dikembangkan dengan fokus pada efisiensi
+                antarmuka pengguna (UI), termasuk penghapusan opsi pendaftaran
+                yang repetitif pada layar login.
+              </p>
+              <div class="flex flex-wrap gap-2 mb-4">
+                <span
+                  class="bg-blue-50 px-3 py-1 text-xs rounded-full text-accent border border-blue-100 font-medium"
+                  >Jetpack Compose</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Proyek 3: Video Edukasi -->
+          <div
+            class="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition duration-300 group flex flex-col border border-gray-100"
+          >
+            <div class="h-48 relative overflow-hidden">
+              <!-- Ganti 'nama-file-gambarmu.jpg' dengan lokasi gambar proyekmu -->
+              <img
+                src="img/proyek3.png"
+                alt="video edukasi"
+                class="w-full h-full object-cover transition duration-300 group-hover:scale-110"
+              />
+
+              <!-- Efek overlay warna biru saat kursor diarahkan tetap dipertahankan -->
+              <div
+                class="absolute inset-0 bg-accent opacity-0 group-hover:opacity-10 transition duration-300"
+              ></div>
+            </div>
+            <div class="p-6 flex-1 flex flex-col">
+              <h3 class="text-xl font-bold mb-2 text-textDark">
+                Produksi Konten Video Edukasi
+              </h3>
+              <p class="text-sm mb-4 flex-1 text-textLight">
+                Pembuatan video edukasi untuk *channel* Ilmuwan Top.
+                Mengedepankan proses penyuntingan secara manual dibandingkan
+                automasi massal guna mempertahankan kontrol penuh atas kualitas
+                visual dan ritme penyampaian informasi.
+              </p>
+              <div class="flex flex-wrap gap-2 mb-4">
+                <span
+                  class="bg-blue-50 px-3 py-1 text-xs rounded-full text-accent border border-blue-100 font-medium"
+                  >Premiere Pro</span
+                >
+                <span
+                  class="bg-blue-50 px-3 py-1 text-xs rounded-full text-accent border border-blue-100 font-medium"
+                  >Video Editing</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Proyek 4: Jam Digital Masjid -->
+          <div
+            class="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition duration-300 group flex flex-col border border-gray-100"
+          >
+            <div class="h-48 relative overflow-hidden">
+              <!-- Ganti 'nama-file-gambarmu.jpg' dengan lokasi gambar proyekmu -->
+              <img
+                src="img/proyek4.JPG"
+                alt="jam masjid digital"
+                class="w-full h-full object-cover transition duration-300 group-hover:scale-110"
+              />
+
+              <!-- Efek overlay warna biru saat kursor diarahkan tetap dipertahankan -->
+              <div
+                class="absolute inset-0 bg-accent opacity-0 group-hover:opacity-10 transition duration-300"
+              ></div>
+            </div>
+            <div class="p-6 flex-1 flex flex-col">
+              <h3 class="text-xl font-bold mb-2 text-textDark">
+                Sistem Jam Digital Masjid
+              </h3>
+              <p class="text-sm mb-4 flex-1 text-textLight">
+                Perancangan dan konfigurasi perangkat keras jam digital yang
+                menampilkan waktu dan jadwal sholat. Melibatkan pengaturan
+                infrastruktur *hardware* secara langsung untuk akurasi ibadah.
+              </p>
+              <div class="flex flex-wrap gap-2 mb-4">
+                <span
+                  class="bg-blue-50 px-3 py-1 text-xs rounded-full text-accent border border-blue-100 font-medium"
+                  >Hardware Support</span
+                >
+                <span
+                  class="bg-blue-50 px-3 py-1 text-xs rounded-full text-accent border border-blue-100 font-medium"
+                  >Troubleshooting</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAGIAN PENGALAMAN -->
+    <!-- BAGIAN PENGALAMAN -->
+    <section id="pengalaman" class="py-24 px-6 md:px-16 bg-bgPrimary">
+      <div class="max-w-4xl mx-auto">
+        <h2 class="text-3xl md:text-4xl font-bold text-accent mb-8">
+          Pengalaman Profesional
+        </h2>
+
+        <!-- Wadah Flexbox untuk memberikan jarak antar kartu pengalaman -->
+        <div class="flex flex-col gap-6">
+          <!-- Pengalaman 1: Balai Batik -->
+          <div
+            class="bg-white p-8 rounded-xl border-l-4 border-accent shadow-md hover:shadow-lg transition duration-300 border border-gray-100"
+          >
+            <div
+              class="flex flex-col md:flex-row md:justify-between md:items-center mb-4"
+            >
+              <div>
+                <h3 class="text-2xl font-bold text-textDark">
+                  Pranata Komputer Terampil (Magang)
+                </h3>
+                <h4 class="text-lg text-accent font-medium">
+                  Balai Batik Jogja
+                </h4>
+              </div>
+            </div>
+            <p class="leading-loose text-textLight">
+              Berperan aktif dalam membangun dan mengembangkan sistem informasi
+              pemesanan internal instansi berbasis web. Rutin berkolaborasi
+              dengan mentor untuk merancang antarmuka aplikasi, mempresentasikan
+              hasil rancangan (*flowchart*), melakukan perbaikan arsitektur
+              sesuai masukan, serta menangani pemeliharaan instalasi jaringan
+              dan konfigurasi perangkat keras (*printer* & BIOS) secara
+              langsung.
+            </p>
+          </div>
+
+          <!-- Pengalaman 2: Video Editor (Baru) -->
+          <div
+            class="bg-white p-8 rounded-xl border-l-4 border-accent shadow-md hover:shadow-lg transition duration-300 border border-gray-100"
+          >
+            <div
+              class="flex flex-col md:flex-row md:justify-between md:items-center mb-4"
+            >
+              <div>
+                <h3 class="text-2xl font-bold text-textDark">Video Editor</h3>
+                <h4 class="text-lg text-accent font-medium">
+                  Studio Channel YouTube "Ilmuwan Top"
+                </h4>
+              </div>
+            </div>
+            <p class="leading-loose text-textLight">
+              Bertanggung jawab penuh atas proses penyuntingan video konten
+              edukasi menggunakan Adobe Premiere Pro. Melakukan proses *editing*
+              secara manual untuk menjaga standar kualitas visual, detail
+              penyampaian informasi, serta memastikan hasil akhir yang menarik
+              dan sesuai dengan identitas *channel*.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAGIAN KONTAK -->
+    <section
+      id="kontak"
+      class="py-24 px-6 md:px-16 bg-bgSecondary border-t border-gray-200 text-center"
+    >
+      <div class="max-w-2xl mx-auto">
+        <!-- Deretan Ikon Media Sosial -->
+        <div class="flex justify-center gap-5 mb-8">
+          <!-- Ikon LinkedIn -->
+          <a
+            href="https://linkedin.com/in/abdulchanan"
+            target="_blank"
+            class="w-12 h-12 bg-white rounded-full flex items-center justify-center text-textLight hover:text-accent hover:-translate-y-1 transition-all duration-300 shadow-sm hover:shadow-md border border-gray-200"
+          >
+            <svg
+              class="w-5 h-5"
+              fill="currentColor"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+            >
+              <path
+                fill-rule="evenodd"
+                d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"
+                clip-rule="evenodd"
+              />
+            </svg>
+          </a>
+
+          <!-- Ikon GitHub -->
+          <a
+            href="https://github.com/CHANAN111"
+            target="_blank"
+            class="w-12 h-12 bg-white rounded-full flex items-center justify-center text-textLight hover:text-gray-900 hover:-translate-y-1 transition-all duration-300 shadow-sm hover:shadow-md border border-gray-200"
+          >
+            <svg
+              class="w-6 h-6"
+              fill="currentColor"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+            >
+              <path
+                fill-rule="evenodd"
+                d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"
+                clip-rule="evenodd"
+              />
+            </svg>
+          </a>
+        </div>
+
+        <h2 class="text-3xl md:text-4xl font-bold text-accent mb-6">
+          Hubungi Saya
+        </h2>
+        <p class="mb-10 text-lg text-textLight">
+          Sedang mencari talenta teknis atau ingin berkolaborasi dalam proyek IT
+          maupun multimedia? Jangan ragu untuk menyapa.
+        </p>
+
+        <!-- Deretan Tombol Kontak -->
+        <div class="flex flex-col sm:flex-row justify-center gap-4">
+          <!-- Tombol WhatsApp -->
+          <!-- Ganti angka 62812... dengan nomor WhatsApp-mu (Gunakan 62 sebagai pengganti 0) -->
+          <a
+            href="https://wa.me/6281237465034"
+            target="_blank"
+            class="inline-flex items-center justify-center gap-2 bg-[#25D366] text-white font-bold py-3 px-8 rounded-md hover:bg-[#1ebe57] transition transform hover:-translate-y-1 shadow-sm"
+          >
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+              <path
+                d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.898-4.45 9.898-9.896 0-2.64-1.027-5.119-2.894-6.985-1.864-1.867-4.346-2.897-6.99-2.896-5.45 0-9.898 4.448-9.898 9.896 0 1.97.55 3.93 1.595 5.564l-1.13 4.127 4.227-1.402zm10.74 7.424c-.594-.298-3.52-1.742-4.065-1.942-.544-.2-1.04-.3-1.434.3-.497.748-1.542 1.941-1.887 2.34-.347.399-.693.447-1.288.15-2.923-1.464-4.887-3.075-6.516-5.698-.346-.546.342-.511 1.488-2.795.148-.298.074-.56-.074-.858-.147-.298-1.433-3.46-1.962-4.738-.515-1.241-1.038-1.072-1.433-1.092-.347-.017-.747-.022-1.143-.022-.397 0-1.04.148-1.585.748-1.882 2.062-1.882 5.032 0 7.426 3.486 4.417 8.163 6.51 12.565 7.915 2.148.683 4.295.585 5.922.355 1.782-.253 3.52-1.442 4.015-2.837.495-1.396.495-2.593.347-2.842-.148-.248-.545-.398-1.139-.697z"
+              />
+            </svg>
+            WhatsApp
+          </a>
+
+          <!-- Tombol Email -->
+          <a
+            href="mailto:abdulchanan76@gmail.com"
+            class="inline-flex items-center justify-center gap-2 bg-white border-2 border-accent text-accent font-bold py-3 px-8 rounded-md hover:bg-accent hover:text-white transition transform hover:-translate-y-1 shadow-sm"
+          >
+            <svg
+              class="w-5 h-5"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
+              ></path>
+            </svg>
+            Email
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer
+      class="bg-white py-8 text-center text-gray-500 text-sm border-t border-gray-200"
+    >
+      <p>&copy; 2026 Abdul Chanan. Dibuat dengan HTML & Tailwind CSS.</p>
+    </footer>
+
+    <!-- SCRIPT MENU MOBILE -->
+    <script>
+      const btn = document.getElementById("burger-btn");
+      const menu = document.getElementById("mobile-menu");
+      const lines = btn.querySelectorAll("span");
+      const links = document.querySelectorAll(".mobile-link");
+
+      function toggleMenu() {
+        menu.classList.toggle("-translate-y-full");
+        menu.classList.toggle("opacity-0");
+        menu.classList.toggle("pointer-events-none");
+
+        lines[0].classList.toggle("translate-y-2");
+        lines[0].classList.toggle("rotate-45");
+        lines[1].classList.toggle("opacity-0");
+        lines[2].classList.toggle("-translate-y-2.5");
+        lines[2].classList.toggle("-rotate-45");
+      }
+
+      btn.addEventListener("click", toggleMenu);
+
+      links.forEach((link) => {
+        link.addEventListener("click", toggleMenu);
+      });
+    </script>
+  </body>
+</html>
